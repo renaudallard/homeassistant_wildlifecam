@@ -1,0 +1,78 @@
+{
+  "title": "Wildlife Cam",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add Wildlife Cam",
+        "menu_options": {
+          "manual": "Manual setup",
+          "scan_bluetooth": "Scan Bluetooth"
+        }
+      },
+      "manual": {
+        "title": "Manual Setup",
+        "data": {
+          "host": "Host (use auto for 192.168.8.120)",
+          "port": "Port",
+          "name": "Name",
+          "ble_address": "Bluetooth address (optional)",
+          "wifi_ssid": "Camera WiFi SSID (optional)",
+          "wifi_password": "Camera WiFi password (default: 12345678)",
+          "wifi_interface": "WiFi interface (optional, e.g. wlan0)",
+          "wifi_backend": "WiFi backend (auto, nmcli, iwctl, wpa_cli)",
+          "wifi_preconnect_ble": "Send BLE WiFi-on before connect",
+          "wifi_preconnect_ble_command": "BLE WiFi-on command"
+        }
+      },
+      "scan_bluetooth": {
+        "title": "Scan Bluetooth",
+        "data": {
+          "ble_address": "Bluetooth device"
+        }
+      }
+    },
+    "error": {
+      "no_devices_found": "No Bluetooth devices found. Wake the camera and try again.",
+      "no_scanner": "No Bluetooth scanner available. Check the Bluetooth integration and adapter."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Wildlife Cam Options",
+        "menu_options": {
+          "manual": "Manual options",
+          "scan_bluetooth": "Scan Bluetooth"
+        }
+      },
+      "manual": {
+        "title": "Manual Options",
+        "description": "Wake path can be a full URL or a path like /?custom=1&cmd=1001. Bluetooth fields use the local adapter. WiFi connect uses nmcli/iwctl/wpa_cli on the host; wpa_cli requires a WiFi interface.",
+        "data": {
+          "wake_path": "Wake path",
+          "timeout": "HTTP timeout (seconds)",
+          "ble_address": "Bluetooth address",
+          "ble_service_uuid": "BLE service UUID",
+          "ble_char_uuid": "BLE characteristic UUID",
+          "ble_wake_command": "BLE wake command",
+          "wifi_ssid": "Camera WiFi SSID",
+          "wifi_password": "Camera WiFi password (default: 12345678)",
+          "wifi_interface": "WiFi interface (optional)",
+          "wifi_backend": "WiFi backend (auto, nmcli, iwctl, wpa_cli)",
+          "wifi_preconnect_ble": "Send BLE WiFi-on before connect",
+          "wifi_preconnect_ble_command": "BLE WiFi-on command"
+        }
+      },
+      "scan_bluetooth": {
+        "title": "Scan Bluetooth",
+        "data": {
+          "ble_address": "Bluetooth device"
+        }
+      }
+    },
+    "error": {
+      "no_devices_found": "No Bluetooth devices found. Wake the camera and try again.",
+      "no_scanner": "No Bluetooth scanner available. Check the Bluetooth integration and adapter."
+    }
+  }
+}
